@@ -1,0 +1,13 @@
+Metric,Value
+mission_success,True
+mission_days,1000
+final_oxygen_buffer,1108.0000000000189
+final_food_buffer,5000000
+final_water_buffer,10000
+average_hsi,1.7940685958872813
+stability_score,0.9647643925844004
+total_water_leaked,64.92840000000079
+spare_parts_used,15
+crew_size,6
+plant_area,25
+final_crew_stress,0
